@@ -1,18 +1,21 @@
+[![make.fun · u-adzinsyariif-quantum-one-liner-sprint-fbe18676](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![rank](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/maelaozera/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/rank.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+[![reward](https://make.fun/badge/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/maelaozera/u-adzinsyariif-quantum-one-liner-sprint-fbe18676/reward.svg)](https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-quantum-one-liner-sprint-fbe18676)
+
 # Quantum One-Liner Sprint
 
-Entry for the make.fun "Quantum One-Liner Sprint" bounty.
+Entry untuk bounty make.fun Quantum One-Liner Sprint — program Python yang menulis satu baris lucu bertema komputer kuantum (maksimal 280 karakter) ke `/output/entry.txt`.
 
-## What it does
+Halaman bounty: https://make.fun/bounty/u-adzinsyariif-quantum-one-liner-sprint-fbe18676
 
-`main.py` writes exactly one funny line, spoken in the voice of a quantum
-computer, to `/output/entry.txt`.
+## Cara menjalankan
 
-## How to run
-
-```sh
+```bash
 python3 main.py
 ```
 
-The program creates `/output` if it does not exist yet, then writes the
-single line to `/output/entry.txt`. It needs no network access and no
-arguments.
+Hasilnya ada di `/output/entry.txt`.
+
+## Lisensi
+
+MIT
